@@ -35,7 +35,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset('images/hero/hero.webp')}" alt="于佳宜抱着新课本站在市第一中学的九月里，传达室墙上的分班榜红纸黑字，梧桐叶的影子落在她肩上" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="于佳宜抱着新课本站在市第一中学九月的公告栏前，栏上贴着四张编班大红纸，梧桐叶的影子落在她肩上" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} ${site.hero.stickerTop}</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('clover')} ${site.hero.stickerBottom}</span>
       </div>
@@ -77,7 +77,7 @@ const joyeIntro = () => {
             <div><span>擅长</span><p>${escapeHTML(joye.strengths)}</p></div>
             <div><span>还在练习</span><p>${escapeHTML(joye.weakness)}</p></div>
           </div>
-          <a class="text-link" href="#/characters">认识新同桌和隔壁班的老朋友 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/characters">认识画桥的新同桌和走廊对面的老朋友 ${icon('arrowRight')}</a>
         </div>
       </div>
       <div class="hero__stats intro__meta" aria-label="这一册的时间和地点">
@@ -92,30 +92,30 @@ const newFriendFeature = () => {
     <section class="section intro intro--reverse" id="baby">
       <div class="section-heading">
         <p class="eyebrow"><span class="eyebrow__line"></span>家里的小学生</p>
-        <h2>那个背书包像背盔甲的小家伙，叫于清华</h2>
-        <p>姐姐进高中，他进小学：九月一日，全家的两个“新生”在同一个早晨出门，一个往东四站路，一个往西两条街。他的问题本写到第八册，问题也升级了：“姐姐，高中，是不是，比小学，多，很多，门？”</p>
+        <h2>那个站队礼站得笔直的小家伙，叫于清华</h2>
+        <p>姐姐进了重新编班的高二（2）班，他在小学二年级：国庆清晨在客厅看升旗直播，小脚并拢、右手举到额边，胳膊都有点抖；冬至蹲在桌边数汤圆；元旦一早看到雪，碗一推就拽姐姐下楼。他的问题本写到第十册，问题也升级了：“姐姐，名次，是不是，很重要？”</p>
       </div>
       <div class="intro__grid">
         <figure class="intro__portrait">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的浅色地垫上，一年级的小男孩把新书包摆得端端正正，面前摊着问题本第八册和拼音本，纸上画着一排小窗户" width="1024" height="768" loading="lazy" />
-          <figcaption>地垫 · 于清华“报到”的地方</figcaption>
+          <img src="${asset('images/scenes/baby-question-book.webp')}" alt="二年级的小男孩站在客厅的小板凳上，怀里抱着一本写满问题的问题本，脚边放着一双叠好的小袜子" width="1024" height="768" loading="lazy" />
+          <figcaption>客厅 · 于清华“看升旗”的地方</figcaption>
         </figure>
         <div class="intro__copy">
-          <span class="tag" style="--tag-color:#B56C67;--tag-soft:#FAE8E5">弟弟 · 小学一年级</span>
-          <h3>问题本的第八册</h3>
-          <p>开学第一周他把语文书落在了食堂，哭完半场，第二天自己挂了个布袋子在书包上，说“这，是，口袋，丢不了”。他学拼音，把 b 和 d 画成两面小旗子；中秋举着缺角的月饼，说月亮也吃了一小口。姐姐的高中、他的小学，都被他一条一条记进了本子。</p>
+          <span class="tag" style="--tag-color:#B56C67;--tag-soft:#FAE8E5">弟弟 · 小学二年级</span>
+          <h3>问题本的第十册</h3>
+          <p>国庆清晨他站在电视机前行队礼，胳膊举得又直又用力；冬至帮姐姐数汤圆，数到二十几就乱，从头再来；元旦一早看到雪，一碗早饭推到一边，拽着姐姐下楼堆雪人；期末查分那晚，他歪着头问：“什么是名次？”</p>
           <blockquote class="intro__quote">
             ${icon('quote')}
-            <p>“姐姐，高中，是不是，比小学，多，很多，门？”</p>
+            <p>“姐姐，名次，是不是，很重要？”</p>
           </blockquote>
           <ul class="trait-list" aria-label="于清华的关键词">
-            <li>一天四十个问题</li><li>书包背成盔甲</li><li>拼音小旗子</li><li>中秋的缺角月饼</li><li>全家的计时器</li>
+            <li>一天四十个问题</li><li>客厅里站得笔直</li><li>帮姐姐数汤圆</li><li>元旦堆雪人</li><li>全家的计时器</li>
           </ul>
           <div class="intro__facts">
-            <div><span>擅长</span><p>把“开学”问成“一起”：一起开学、一起放学、一起等姐姐下晚自习；问题本一册不够，写到了第八册。</p></div>
-            <div><span>还在练习</span><p>把 b 和 d 分清、把语文书看住，以及接受“晚自习要比一年级多上两节课”这件事。</p></div>
+            <div><span>擅长</span><p>把“长大”问成具体的事：什么是名次、雪明天还在不在、汤圆到底有多少个；问题本一册不够，写到了第十册。</p></div>
+            <div><span>还在练习</span><p>数数到二十几不乱、把队礼站到胳膊不抖，以及接受“姐姐进了新班，放学还是比我晚”这件事。</p></div>
           </div>
-          <a class="text-link" href="#/stories/1">读《报到日》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/29">读《元旦》 ${icon('arrowRight')}</a>
         </div>
       </div>
     </section>
@@ -128,7 +128,7 @@ const characterCards = () => `
       <div>
         <p class="eyebrow"><span class="eyebrow__line"></span>新朋友，老朋友</p>
         <h2>六所学校，一个群</h2>
-        <p>他们分散在五所学校，所以每次碰头，世界都会变大一点。</p>
+        <p>编班以后，六个老队员散在五所学校、九个班，群名被恒之改成了“六校九班联络处”。</p>
       </div>
       <a class="text-link" href="#/characters">看看他们的故事 ${icon('arrowRight')}</a>
     </div>
@@ -160,7 +160,7 @@ const storyEntrance = () => `
       <div>
         <p class="eyebrow"><span class="eyebrow__line"></span>${site.storyCount} 篇小日记</p>
         <h2>整个学期，一眼看见</h2>
-        <p>从九月的分班榜，到一月的第一场雪。每一个小格子，都是一天。</p>
+        <p>从九月的四张编班红纸，到一月的寒假第一天。每一个小格子，都是一天。</p>
       </div>
       <a class="text-link" href="#/stories">进入全部故事 ${icon('arrowRight')}</a>
     </div>
@@ -180,7 +180,7 @@ const storyEntrance = () => `
     <div class="latest-stories">
       <div class="latest-stories__head">
         <h3>最近的三篇</h3>
-        <span>期末、大雪和寒假，都在学期的尾巴上</span>
+        <span>期末、初雪和寒假，都在学期的尾巴上</span>
       </div>
       <div class="story-grid story-grid--three">
         ${stories.slice(-3).map((story) => storyCard(story)).join('')}
@@ -193,7 +193,7 @@ const chapterNav = () => `
   <section class="section chapters-preview" id="chapters">
     <div class="section-heading">
       <p class="eyebrow"><span class="eyebrow__line"></span>五个章节</p>
-      <h2>高一上学期，分成五段小路</h2>
+      <h2>高二上学期，分成五段小路</h2>
       <p>每一段都有自己的天气、问题和长大一点点的地方。</p>
     </div>
     <div class="chapter-grid">
@@ -258,8 +258,8 @@ const timeline = () => `
   <section class="section timeline-section">
     <div class="section-heading">
       <p class="eyebrow"><span class="eyebrow__line"></span>成长时间线</p>
-      <h2>从九月的分班榜，到一月的一场大雪</h2>
-      <p>半年不长，但足够把高中的第一个学期过完：从报到日的新校服，到散学式的成绩单；从物理课上的“先看条件”，到六号楼宿舍窗上的霜花。</p>
+      <h2>从九月的编班红纸，到一月的寒假第一天</h2>
+      <p>半年不长，但足够把高二上学期过完：从校门口那四张红纸，到散学式上那张进步奖；从第一次月考的第十二名，到期末回到年级第二十四名。</p>
     </div>
     <ol class="timeline">
       ${chapters
@@ -286,29 +286,29 @@ const twoWorlds = () => `
     <div class="section-heading">
       <p class="eyebrow"><span class="eyebrow__line"></span>两个小世界</p>
       <h2>家里和学校，各有一半的故事</h2>
-      <p>家里是背着盔甲书包的一年级新生和第八册问题本；学校里是画窗的住校同桌和物理课上的“先看条件”。</p>
+      <p>家里是看升旗站得笔直的小学生和冬至的汤圆；学校里是画桥的新同桌和走廊尽头那扇画窗。</p>
     </div>
     <div class="world-grid">
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，一年级的小男孩举着画满小窗户的纸，姐姐蹲下来和他平视，手里拿着问题本" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/baby-question-book.webp')}" alt="冬天清晨的客厅，二年级的小男孩站在电视机前仰头看升旗，手里攥着问题本第十册" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>
-          <h3>两个新生，一个九月</h3>
-          <p>姐姐进高中，弟弟进小学。他问“高中是不是比小学多很多门”，他给拼音的 b 和 d 画小旗子，他把语文书落过一次食堂，然后自己缝了个布袋子——“这，是，口袋，丢不了。”</p>
-          <a class="text-link" href="#/stories/1">读《报到日》 ${icon('arrowRight')}</a>
+          <h3>两个学生，一个九月</h3>
+          <p>姐姐进了重新编班的高二（2）班，弟弟进了小学二年级。国庆他看升旗站得笔直，冬至帮姐姐数汤圆，元旦一早拽姐姐下楼堆雪人，期末问“什么是名次”。</p>
+          <a class="text-link" href="#/stories/29">读《元旦》 ${icon('arrowRight')}</a>
         </div>
       </article>
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/letter-window.webp')}" alt="夜晚的教室里，同桌的女孩低头在草稿纸角落画一扇小窗，窗台上有水杯，窗外是宿舍楼的灯火" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/field-class.webp')}" alt="秋天的山坡上，学生们围着裸露的岩层断层，一位老师举着地质锤讲解，远处是蜿蜒的古河道" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#5F7A57;--tag-soft:#EDF2E8">在学校</span>
-          <h3>一扇纸上的窗，一片真的雪</h3>
-          <p>新同桌林知夏，外校考来的住校生，草稿纸的角落永远有一扇窗。她说想家的时候就画一扇——“窗画好了，家就到了。”到了一月，她终于见到了人生第一场雪。</p>
-          <a class="text-link" href="#/stories/7">读《草稿纸上的窗户》 ${icon('arrowRight')}</a>
+          <h3>一扇画在走廊尽头的窗，一次看真山的野外课</h3>
+          <p>编班后知夏选了历史，搬去走廊尽头的（4）班；新同桌沈可在课本边缘画满桥。十月岳老师带全班出城看断层和古河道——课本上一条弯弯曲曲的等高线，第一次变成脚底下的坡。</p>
+          <a class="text-link" href="#/stories/14">读《野外课》 ${icon('arrowRight')}</a>
         </div>
       </article>
     </div>
@@ -320,7 +320,7 @@ const philosophy = () => `
     <div class="philosophy__intro">
       <p class="eyebrow"><span class="eyebrow__line"></span>创作手记</p>
       <h2>我们想写的，不是“完美小孩”</h2>
-      <p>佳宜会在编班红纸前把自己的名字看三遍，会在晚自习的走廊上站五分钟看操场，会在月考的卷子上把第一道自己弄懂的题标出来。高二上学期的她正在学第四件事：换个地方，把根扎下去。故事不急着讲道理，只把一天认真记录下来。</p>
+      <p>佳宜会在编班红纸前把自己的名字看三遍，会在晚自习的走廊上站五分钟看操场，会在期中出分那晚把错题剪成“十一月手账”。高二上学期的她正在学第五件事：换了教室，换了同伴，走路的人没换。故事不急着讲道理，只把一天认真记录下来。</p>
       <a class="text-link" href="#/about">读完整的创作手记 ${icon('arrowRight')}</a>
     </div>
     <div class="principles">
@@ -332,7 +332,7 @@ const philosophy = () => `
       <article class="principle-card">
         <span class="principle-card__icon">${icon('leaf')}</span>
         <h3>从真实的小事出发</h3>
-        <p>一张被风吹起的数学卷、一声食堂二楼的“哎”、一场跑到最后一圈才敢掉的眼泪。成长很少发生在惊天动地的大事里，更多时候，它藏在你被迫松手、又自己走回去的那一步里。</p>
+        <p>一张编班红纸、一节亮到十点半的晚自习、一次退回四十三名的期中。成长很少发生在惊天动地的大事里，更多时候，它藏在你换了一间新教室、重新把根往土里挪的那一寸里。</p>
       </article>
       <article class="principle-card">
         <span class="principle-card__icon">${icon('book')}</span>
@@ -343,7 +343,7 @@ const philosophy = () => `
     <div class="series-strip">
       <div class="series-strip__text">
         <strong>${site.seriesNote}</strong>
-        <p>高中有六个学期：这一册从初中毕业的夏天接着长——初中学会了好好告别，高中要学会重新出发。后面还有五个学期在排队。</p>
+        <p>高中有六个学期：这一册接着高一下学期的选科编班往下写——高二（2）班四十六个人，要从九月重新认到一月。后面还有三个学期在排队。</p>
       </div>
       <div class="series-strip__pills">
         ${seriesPlan

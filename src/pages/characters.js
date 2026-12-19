@@ -40,22 +40,22 @@ const profile = (friend, index) => {
 };
 
 const leafMap = [
-  { name: '找步点', owner: '于佳宜 · 高二二班', color: '#A9852D', soft: '#F7F0DC' },
+  { name: '扎根', owner: '于佳宜 · 高二二班', color: '#A9852D', soft: '#F7F0DC' },
+  { name: '画桥', owner: '沈可 · 高二二班', color: '#5E8B7D', soft: '#E9F2EF' },
   { name: '画窗', owner: '林知夏 · 高二四班', color: '#5E8B7D', soft: '#E9F2EF' },
-  { name: '记账', owner: '王恒之 · 高二二班', color: '#567D8C', soft: '#EAF1F3' },
-  { name: '递手', owner: '何棠 · 八中', color: '#B0722F', soft: '#F8EEDF' }
+  { name: '记账', owner: '王恒之 · 高二二班', color: '#567D8C', soft: '#EAF1F3' }
 ];
 
 export const charactersPage = {
   title: '新朋友，老朋友',
-  description: '认识市第一中学高二（2）班的于佳宜、搬到历史班的画窗同桌林知夏、班主任郑老师，还有散在五所学校的四叶草老队员、上小学二年级的弟弟于清华，与《佳宜时光》高中篇的大人们。',
+  description: '认识市第一中学高二（2）班的于佳宜、画桥的新同桌沈可、搬到历史班（4）班的画窗同桌林知夏、班主任郑老师，还有散在五所学校的四叶草老队员、上小学二年级的弟弟于清华，与《佳宜时光》高中篇的大人们。',
   render: () => `
     <div class="page page--characters">
       <section class="characters-hero">
         <div class="page-shell characters-hero__inner">
           <div class="characters-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>${site.school} · ${site.className}</p>
-            <h1>六件校服，一个群</h1>
+            <h1>换了教室，一个群</h1>
             <p class="characters-hero__subtitle">编班以后，四叶草从“六个人分进五所学校”变成了“六校九班”：于佳宜在高二（2）班，窗外是四楼西头那排梧桐；走廊尽头的（4）班有知夏，隔壁（1）班有罗一鸣，恒之干脆成了她的新后桌。他们还是老规矩：每周日晚八点群视频，谁迟到谁罚歌；每月最后一个周日，能到的到老槐树下，到不了的把手机支在树根上。恒之把群名改成了“六校九班联络处”，还附了一张手画的表格——人散了，账不能散。</p>
             <div class="characters-hero__meta">
               <span>${icon('clover')} 新集合点：每周日晚八点，群视频</span>
@@ -92,7 +92,7 @@ export const charactersPage = {
           <div class="section-heading">
             <p class="eyebrow"><span class="eyebrow__line"></span>故事里的大人</p>
             <h2 id="grownups-title">他们也在慢慢学着当大人</h2>
-            <p>大人不是答案机器。妈妈给两个“新生”各煮了一个“圆满蛋”；爸爸在中学操场边站了很久说“学校真大”；郑老师会在课上答不上学生的问题，说“明天给你”，第二天真的带着书来补；岑老师讲“数学不急”，水果糖只给“自己挣”的进步；韩老师的初一班升了初二，回信只有三行：“五楼的风景好，可别忘了，楼下还有人仰着头看你。”奶奶在电话里不问分数，只问：“晚饭，吃了吗？”</p>
+            <p>大人不是答案机器。郑老师编班第一天写下“先看条件”，教师节被四十六个橘子塞满铁皮盒；岑老师只认“当时怎么想的”错题本；岳老师把中国地形图挂成一道瀑布，又带全班去城郊看断层；韩老师带着新初二（5）班，回信说“新班像新地，先翻土，再下种”；爸爸穿着熨平的夹克来开家长会，听郑老师说“有的孩子是竹子，前几年只长根”；奶奶说“挪了地方，先别急着长，先认土”。</p>
           </div>
           <div class="grownups-grid">
             ${grownups
@@ -115,25 +115,25 @@ export const charactersPage = {
 
         <section class="clover-rules" aria-labelledby="clover-rules-title">
           <div class="clover-rules__visual">
-            <img src="${asset('images/scenes/school-gate.webp')}" alt="市第一中学门口的梧桐道，落叶铺了一地，远处几个背书包的学生正往教学楼走，天是很高的秋天蓝" width="1024" height="768" loading="lazy" />
+            <img src="${asset('images/scenes/class-list.webp')}" alt="九月一日的校门口，公告栏上贴着四张大红纸，学生们挤在名单前找名字，清晨阳光穿过梧桐叶" width="1024" height="768" loading="lazy" />
             <span class="clover-rules__stamp">${icon('clover')} 新约</span>
           </div>
           <div class="clover-rules__content">
             <p class="eyebrow"><span class="eyebrow__line"></span>人民公园 · 老槐树</p>
             <h2 id="clover-rules-title">四叶草新约</h2>
-            <p class="clover-rules__note">这是四叶草最早的那张作业纸的第三代抄本：一年级写的原版、初一重抄的第二版，和高一开学第一周群视频里定下的这一版。纸换了两次，七条变成四条，可指头还是那四根——隔着屏幕，也要举一下。</p>
+            <p class="clover-rules__note">这是四叶草最早的那张作业纸的第四代抄本：一年级写的原版、初一重抄的第二版、高一开学定下的第三版，和高二编班第一周群视频里定下的这一版。纸换了三次，七条变成四条，可指头还是那四根——隔着屏幕，也要举一下。</p>
             <ol class="rules-list">
               ${cloverRules.map((rule, index) => `<li><span>${String(index + 1).padStart(2, '0')}</span><p>${rule}</p></li>`).join('')}
             </ol>
-            <a class="text-link" href="#/stories/8">读《国庆·老槐树》 ${icon('arrowRight')}</a>
+            <a class="text-link" href="#/stories/7">读《秋分》 ${icon('arrowRight')}</a>
           </div>
         </section>
 
         <section class="leaf-map-section" aria-labelledby="leaf-map-title">
           <div class="section-heading">
             <p class="eyebrow"><span class="eyebrow__line"></span>五所学校</p>
-            <h2 id="leaf-map-title">每片叶子，落在不同的校门口</h2>
-            <p>五所学校，五个方向。一中在本区的东边，八中隔两条街，三中在南边，实验在城北，二中靠着图书馆。课间十分钟不再能跨两层楼见一面，可每片叶子带的那个词没变：佳宜还是那个找步点的人，知夏负责把窗画好，恒之记账，何棠递手——城市变大了，四叶草变小了，正好装进各自的校服口袋。</p>
+            <h2 id="leaf-map-title">每片叶子，落在不同的教室</h2>
+            <p>编班以后，六个人分在五所学校、九个班：佳宜和恒之在一中高二（2）班，罗一鸣在隔壁（1）班，知夏在走廊尽头的（4）班；何棠在八中，秦朗在三中，小鸥在实验，清和在二中。课间十分钟不再能跨两层楼见一面，可每片叶子带的那个词没变：佳宜找路，知夏画窗，沈可画桥，恒之记账。</p>
           </div>
           <div class="leaf-map">
             ${leafMap
@@ -151,8 +151,8 @@ export const charactersPage = {
         <aside class="characters-cta">
           <span class="characters-cta__icon">${icon('sparkle')}</span>
           <div>
-            <h2>故事换了地方，问题没有</h2>
-            <p>从九月一日分班榜前的那一眼，一直写到一月寒假前的最后一场雪。${site.storyCount} 篇日记都按日期排好了，先从第 1 篇读起吧。</p>
+            <h2>故事从编班第一天开始</h2>
+            <p>从九月一日校门口的四张红纸，到一月二十三日散学式后那张写着“下学期见”的黑板。${site.storyCount} 篇日记都按日期排好了，先从第 1 篇读起吧。</p>
             <div class="characters-cta__actions">
               <a class="button button--primary" href="#/stories">打开故事书架</a>
               <a class="button button--ghost" href="#/about">了解整个系列 ${icon('arrowRight')}</a>
